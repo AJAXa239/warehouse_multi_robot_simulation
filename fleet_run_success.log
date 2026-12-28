@@ -1,0 +1,111 @@
+[husky1] driving to (3.2, 13.7)
+[INFO] [1798447932.109760061] [husky1.basic_navigator]: Navigating to goal: 3.17 13.65...
+[husky1] driving to (5.0, 13.7)
+[INFO] [1798447997.582284467] [husky1.basic_navigator]: Navigating to goal: 4.97 13.65...
+data: true
+
+data: true
+
+data: true
+
+[husky1] loading
+[husky2] driving to (2.0, 12.3)
+[INFO] [1798448070.089878200] [husky2.basic_navigator]: Navigating to goal: 1.9999999999999982 12.259999999999998...
+[INFO] [1798448074.305294973] [ros_gz_sim]: Requesting list of world names.
+[INFO] [1798448074.508567104] [ros_gz_sim]: Entity creation successful.
+[INFO] [1798448077.558314919] [ros_gz_sim]: Requesting list of world names.
+[INFO] [1798448077.762979778] [ros_gz_sim]: Entity creation successful.
+[husky1] driving to (9.4, -19.5)
+[INFO] [1798448102.644434935] [husky1.basic_navigator]: Navigating to goal: 9.44 -19.54...
+[husky2] driving to (3.2, 13.7)
+[INFO] [1798448134.461299879] [husky2.basic_navigator]: Navigating to goal: 3.17 13.65...
+[husky2] driving to (5.0, 13.7)
+[INFO] [1798448141.725969559] [husky2.basic_navigator]: Navigating to goal: 4.97 13.65...
+data: true
+
+data: true
+
+data: true
+
+[husky2] loading
+[husky3] driving to (2.0, 12.3)
+[INFO] [1798448224.595887861] [husky3.basic_navigator]: Navigating to goal: 1.9999999999999982 12.259999999999998...
+[INFO] [1798448231.891392430] [ros_gz_sim]: Requesting list of world names.
+[INFO] [1798448232.095885050] [ros_gz_sim]: Entity creation successful.
+[husky1] driving to (10.5, -17.9)
+[INFO] [1798448233.223064840] [husky1.basic_navigator]: Navigating to goal: 10.49 -17.85...
+[husky1] driving to (12.3, -17.9)
+[INFO] [1798448241.977792925] [husky1.basic_navigator]: Navigating to goal: 12.29 -17.85...
+data: true
+
+data: true
+
+data: true
+
+data: true
+
+[husky1] unloading
+[husky2] driving to (9.4, -19.5)
+[INFO] [1798448262.216621158] [husky2.basic_navigator]: Navigating to goal: 9.44 -19.54...
+[INFO] [1798448265.709342989] [ros_gz_sim]: Requesting list of world names.
+[INFO] [1798448265.915294606] [ros_gz_sim]: Entity creation successful.
+[WARN] [1798448266.203982179] [rcl.logging_rosout]: Publisher already registered for node name: 'load_cargo'. If this is due to multiple nodes with the same name then all logs for the logger named 'load_cargo' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+data: true
+
+[husky1] driving to (-0.5, 0.3)
+[INFO] [1798448288.022810170] [husky1.basic_navigator]: Navigating to goal: -0.54 0.32...
+[husky3] driving to (3.2, 13.7)
+[INFO] [1798448303.264740133] [husky3.basic_navigator]: Navigating to goal: 3.17 13.65...
+[husky3] driving to (5.0, 13.7)
+[INFO] [1798448310.319184228] [husky3.basic_navigator]: Navigating to goal: 4.97 13.65...
+[husky1] DELIVERY COMPLETE
+data: true
+
+data: true
+
+data: true
+
+[husky3] loading
+[INFO] [1798448394.311856259] [ros_gz_sim]: Requesting list of world names.
+[INFO] [1798448394.516311809] [ros_gz_sim]: Entity creation successful.
+[husky2] driving to (10.5, -17.9)
+[INFO] [1798448399.797313183] [husky2.basic_navigator]: Navigating to goal: 10.49 -17.85...
+[husky2] driving to (12.3, -17.9)
+[INFO] [1798448407.753013633] [husky2.basic_navigator]: Navigating to goal: 12.29 -17.85...
+data: true
+
+data: true
+
+data: true
+
+data: true
+
+[husky3] driving to (9.4, -19.5)
+[INFO] [1798448420.572998373] [husky3.basic_navigator]: Navigating to goal: 9.44 -19.54...
+[husky2] unloading
+[WARN] [1798448430.666899351] [rcl.logging_rosout]: Publisher already registered for node name: 'load_cargo'. If this is due to multiple nodes with the same name then all logs for the logger named 'load_cargo' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+data: true
+
+[husky2] driving to (-2.3, -0.0)
+[INFO] [1798448452.693743795] [husky2.basic_navigator]: Navigating to goal: -2.32 -0.02...
+[husky2] DELIVERY COMPLETE
+[husky3] driving to (10.5, -17.9)
+[INFO] [1798448542.238136272] [husky3.basic_navigator]: Navigating to goal: 10.49 -17.85...
+[husky3] driving to (12.3, -17.9)
+[INFO] [1798448549.893640155] [husky3.basic_navigator]: Navigating to goal: 12.29 -17.85...
+data: true
+
+data: true
+
+data: true
+
+data: true
+
+[husky3] unloading
+[WARN] [1798448572.481299294] [rcl.logging_rosout]: Publisher already registered for node name: 'load_cargo'. If this is due to multiple nodes with the same name then all logs for the logger named 'load_cargo' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+data: true
+
+[husky3] driving to (2.3, 0.0)
+[INFO] [1798448592.565215877] [husky3.basic_navigator]: Navigating to goal: 2.34 0.02...
+[husky3] DELIVERY COMPLETE
+Finished in 728 s

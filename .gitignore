@@ -1,0 +1,7 @@
+build/
+install/
+log/
+src/
+*.before_tray
+model-husky*.sdf
+__pycache__/
