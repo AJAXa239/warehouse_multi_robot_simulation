@@ -10,7 +10,7 @@ the second arm unloads it. The robots work overlapped and queue at the arms.
 ![image](docs/Multi1.gif)
 
 ## Rviz
-![image]()
+![image](docs/Multi_sim.gif)
 
 ## Setup
 The scripts expect the repo at `~/warehouse_ws`.
