@@ -202,7 +202,17 @@
                     </linear_acceleration>
                 </imu>
       <topic>imu</topic><gz_frame_id>imu_link</gz_frame_id></sensor>
-    <visual name="tray_floor_visual"><pose>0 0 0.2525 0 0 0</pose><geometry><box><size>0.36 0.26 0.01</size></box></geometry></visual><collision name="tray_floor_collision"><pose>0 0 0.2525 0 0 0</pose><geometry><box><size>0.36 0.26 0.01</size></box></geometry></collision><visual name="tray_front_visual"><pose>0.175 0 0.2775 0 0 0</pose><geometry><box><size>0.01 0.26 0.04</size></box></geometry></visual><collision name="tray_front_collision"><pose>0.175 0 0.2775 0 0 0</pose><geometry><box><size>0.01 0.26 0.04</size></box></geometry></collision><visual name="tray_back_visual"><pose>-0.175 0 0.2775 0 0 0</pose><geometry><box><size>0.01 0.26 0.04</size></box></geometry></visual><collision name="tray_back_collision"><pose>-0.175 0 0.2775 0 0 0</pose><geometry><box><size>0.01 0.26 0.04</size></box></geometry></collision><visual name="tray_left_visual"><pose>0 0.125 0.2775 0 0 0</pose><geometry><box><size>0.34 0.01 0.04</size></box></geometry></visual><collision name="tray_left_collision"><pose>0 0.125 0.2775 0 0 0</pose><geometry><box><size>0.34 0.01 0.04</size></box></geometry></collision><visual name="tray_right_visual"><pose>0 -0.125 0.2775 0 0 0</pose><geometry><box><size>0.34 0.01 0.04</size></box></geometry></visual><collision name="tray_right_collision"><pose>0 -0.125 0.2775 0 0 0</pose><geometry><box><size>0.34 0.01 0.04</size></box></geometry></collision></link>
+    <visual name="tray_floor_visual"><pose>0 0 0.2525 0 0 0</pose><geometry><box><size>0.36 0.26 0.01</size></box></geometry></visual><collision name="tray_floor_collision"><pose>0 0 0.2525 0 0 0</pose><geometry><box><size>0.36 0.26 0.01</size></box></geometry></collision><visual name="tray_front_visual"><pose>0.175 0 0.2775 0 0 0</pose><geometry><box><size>0.01 0.26 0.04</size></box></geometry></visual><collision name="tray_front_collision"><pose>0.175 0 0.2775 0 0 0</pose><geometry><box><size>0.01 0.26 0.04</size></box></geometry></collision><visual name="tray_back_visual"><pose>-0.175 0 0.2775 0 0 0</pose><geometry><box><size>0.01 0.26 0.04</size></box></geometry></visual><collision name="tray_back_collision"><pose>-0.175 0 0.2775 0 0 0</pose><geometry><box><size>0.01 0.26 0.04</size></box></geometry></collision><visual name="tray_left_visual"><pose>0 0.125 0.2775 0 0 0</pose><geometry><box><size>0.34 0.01 0.04</size></box></geometry></visual><collision name="tray_left_collision"><pose>0 0.125 0.2775 0 0 0</pose><geometry><box><size>0.34 0.01 0.04</size></box></geometry></collision><visual name="tray_right_visual"><pose>0 -0.125 0.2775 0 0 0</pose><geometry><box><size>0.34 0.01 0.04</size></box></geometry></visual><collision name="tray_right_collision"><pose>0 -0.125 0.2775 0 0 0</pose><geometry><box><size>0.34 0.01 0.04</size></box></geometry></collision><visual name="base_link_fixed_joint_lump__user_rail_link_visual_13">
+        <pose frame="">0.272 0 0.245 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>meshes/user_rail.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      
+      </link>
     <link name="front_left_wheel_link">
       <pose frame="">0.256 0.2854 0.03282 0 -0 0</pose>
       <inertial>

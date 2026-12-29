@@ -45,12 +45,19 @@ def clear_spot(want):
 
 def lock(name):
     handle = open(f'{STATE}/{name}.lock', 'w')
+    began = time.time()
     fcntl.flock(handle, fcntl.LOCK_EX)
+    if name != 'world':
+        say(sys.argv[1], f'waited {time.time() - began:.0f} s for {name}')
     return handle
 
 
 def say(ns, text):
     print(f'[{ns}] {text}', flush=True)
+    folder = os.path.expanduser('~/warehouse_ws/results')
+    os.makedirs(folder, exist_ok=True)
+    with open(f'{folder}/events.csv', 'a') as f:
+        f.write(f'{time.time():.1f},{ns},"{text}"\n')
 
 
 def drive(nav, ns, goal, release=None):
@@ -81,6 +88,8 @@ def robot_pose(name):
 
 def dock(ns, station, box=None):
     """Simulated docking, moves the box together with the robot."""
+    error = math.dist(robot_pose(ns)[:2], station)
+    say(ns, f'docking error {error:.2f} m')
     world = lock('world')
     rel = None
     if box:
