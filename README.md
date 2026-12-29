@@ -49,12 +49,13 @@ the 2 GB swap. A robot's Nav2 stopped responding during the run.
 A full run (3 deliveries, overlapped, 728 s) used about **2.85 GB**, down
 from about 5 GB (roughly 43% less).
 
-## Startup readings along the way
-| Setup | RAM used | Swap used | Real-time factor |
-|---|---|---|---|
-| Fast DDS, ogre2, full Nav2 | 3.7 GB | 794 MB | 0.47 |
-| Fast DDS, ogre1, lighter world, browsers closed | 3.3 GB | ~0 | 0.71 |
-| CycloneDDS, ogre1 lidar, ogre2 window | 3.1 GB | ~1 MB | 0.62 |
+## Peak RAM during delivery runs
+| Setup | Peak RAM |
+|---|---|
+| Fast DDS, full Nav2 | ~5.06 GB (2 GB swap full) |
+| CycloneDDS, full Nav2 | ~5 GB |
+| CycloneDDS, slim Nav2 | ~2.85 GB |
+
 
 
 ## Third-party assets
