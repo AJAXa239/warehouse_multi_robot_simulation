@@ -39,3 +39,4 @@ See [docs/memory_optimization.md](docs/memory_optimization.md).
   (copy in `models/panda_description`; the code uses the installed package).
 - Husky model: MARBLE_HUSKY_SENSOR_CONFIG_2 by OpenRobotics on Gazebo Fuel,
   modified (sensors removed, drive plugin and cargo tray added).
+# warehouse_multi_robot_simulation
