@@ -5,6 +5,12 @@ Gazebo Harmonic, Nav2, MoveIt 2), running on a CPU-only laptop with 6 GB RAM.
 One arm loads a box onto a robot, the robot drives across the warehouse, and
 the second arm unloads it. The robots work overlapped and queue at the arms.
 
+## Gazebo
+![image]()
+
+## Rviz
+![image]()
+
 ## Setup
 The scripts expect the repo at `~/warehouse_ws`.
 
