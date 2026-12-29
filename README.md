@@ -6,7 +6,7 @@ One arm loads a box onto a robot, the robot drives across the warehouse, and
 the second arm unloads it. The robots work overlapped and queue at the arms.
 
 ## Gazebo
-![image]()
+![image](docs/Multi2.gif)
 
 ## Rviz
 ![image]()
