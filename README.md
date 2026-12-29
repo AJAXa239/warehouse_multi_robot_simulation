@@ -7,6 +7,7 @@ the second arm unloads it. The robots work overlapped and queue at the arms.
 
 ## Gazebo
 ![image](docs/Multi2.gif)
+![image](docs/Multi1.gif)
 
 ## Rviz
 ![image]()
