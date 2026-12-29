@@ -127,7 +127,7 @@ def generate_launch_description():
                                '--controller-manager-timeout', '120'])
 
     return LaunchDescription([
-        ExecuteProcess(cmd=['gz', 'sim', '-r', '/tmp/warehouse.sdf'], output='screen',
+        ExecuteProcess(cmd=['gz', 'sim', '-r', *(['-s'] if os.environ.get('HEADLESS') == '1' else []), *(['-s'] if os.environ.get('HEADLESS') == '1' else []), '/tmp/warehouse.sdf'], output='screen',
                        additional_env={'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share:'
                        '/opt/ros/jazzy/share/nav2_minimal_tb4_sim/worlds',
                                        'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/ros/jazzy/lib'}),

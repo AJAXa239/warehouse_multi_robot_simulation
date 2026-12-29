@@ -29,3 +29,12 @@ from about 5 GB (roughly 43% less).
 ## Limits of these numbers
 They are single observations, and several changes overlap, so the saving
 of each change on its own was not measured.
+
+## Peak RAM during delivery runs
+| Setup | Peak RAM |
+|---|---|
+| Fast DDS, full Nav2 | ~5.06 GB (2 GB swap full) |
+| CycloneDDS, full Nav2 | ~5 GB |
+| CycloneDDS, slim Nav2 | ~2.85 GB |
+
+The largest drop came after slimming Nav2.

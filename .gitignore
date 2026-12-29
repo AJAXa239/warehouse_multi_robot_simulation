@@ -5,3 +5,9 @@ src/
 *.before_tray
 model-husky*.sdf
 __pycache__/
+spawns.yaml
+*.log
+results/logs/
+spawns.yaml
+*.log
+results/logs/
