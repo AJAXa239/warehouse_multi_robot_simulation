@@ -5,6 +5,13 @@ Gazebo Harmonic, Nav2, MoveIt 2), running on a CPU-only laptop with 6 GB RAM.
 One arm loads a box onto a robot, the robot drives across the warehouse, and
 the second arm unloads it. The robots work overlapped and queue at the arms.
 
+## Gazebo
+![image](docs/Multi2.gif)
+![image](docs/Multi1.gif)
+
+## Rviz
+![image](docs/Multi_sim.gif)
+
 ## Setup
 The scripts expect the repo at `~/warehouse_ws`.
 
@@ -28,11 +35,35 @@ For RViz only, start with `HEADLESS=1`, then
 ## Memory optimization
 See [docs/memory_optimization.md](docs/memory_optimization.md).
 
-## Simulated parts and limitations
-- Docking teleports the robot to the station.
-- Suction is a Gazebo detachable joint.
-- The arms read true positions from Gazebo.
-- The queue order is fixed; there is no task allocator.
+# Memory optimization: 3 robots and 2 arms on a 6 GB, CPU-only laptop
+
+## Problem
+The overlapped 3-robot run used about 5.06 GB of 5.66 GB RAM and filled
+the 2 GB swap. A robot's Nav2 stopped responding during the run.
+
+## What I did
+- **CycloneDDS** instead of the default Fast DDS.
+- **Slimmer Nav2** per robot: map resolution 0.03 m to 0.09 m, costmaps at
+  0.1 m, AMCL limited to 300-800 particles, and route, docking, waypoint
+  follower and smoother servers removed.
+- **Lighter Gazebo world:** shadows off, non-directional lights removed.
+- **Less on screen:** no RViz, MoveIt and Nav2 in the background,
+  browsers closed.
+- **Tried ogre1** instead of ogre2, then reverted: colours looked wrong,
+  and a robot hit a shelf while the lidar was rendered with ogre1.
+
+## Result
+A full run (3 deliveries, overlapped, 728 s) used about **2.85 GB**, down
+from about 5 GB (roughly 43% less).
+
+## Peak RAM during delivery runs
+| Setup | Peak RAM |
+|---|---|
+| Fast DDS, full Nav2 | ~5.06 GB (2 GB swap full) |
+| CycloneDDS, full Nav2 | ~5 GB |
+| CycloneDDS, slim Nav2 | ~2.85 GB |
+
+
 
 ## Third-party assets
 - Panda description: from the ROS package `moveit_resources_panda_description`
