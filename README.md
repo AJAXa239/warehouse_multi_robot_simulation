@@ -35,7 +35,7 @@ For RViz only, start with `HEADLESS=1`, then
 ## Memory optimization
 See [docs/memory_optimization.md](docs/memory_optimization.md).
 
-# Memory optimization: 3 robots and 2 arms on a 6 GB, CPU-only laptop
+# Memory optimization: 3 robots and 2 arms on a 6 GB memory
 
 ## Problem
 The overlapped 3-robot run used about 5.06 GB of 5.66 GB RAM and filled
