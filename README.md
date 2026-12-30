@@ -32,9 +32,6 @@ The scripts expect the repo at `~/warehouse_ws`.
 For RViz only, start with `HEADLESS=1`, then
 `ros2 launch ~/warehouse_ws/launch/rviz_fleet.launch.py`.
 
-## Memory optimization
-See [docs/memory_optimization.md](docs/memory_optimization.md).
-
 # Memory optimization: 3 robots and 2 arms on a 6 GB memory
 
 ## Problem
