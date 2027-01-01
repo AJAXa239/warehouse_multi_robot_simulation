@@ -6,10 +6,12 @@ One arm loads a box onto a robot, the robot drives across the warehouse, and
 the second arm unloads it. The robots work overlapped and queue at the arms.
 
 ## Gazebo
+The full delivery cycle in Gazebo Harmonic: a Panda arm places a box on a Husky, the robot drives across the warehouse, and a second arm unloads it. Three robots take turns at the arms, so the next one moves up while another is still delivering.
 ![image](docs/Multi2.gif)
 ![image](docs/Multi1.gif)
 
 ## Rviz
+The same system in RViz: the warehouse map, the three Husky robots, their lidar scans and the Nav2 paths they plan. When two moving robots get too close, the C++ coordinator makes one wait for the other.
 ![image](docs/Multi_sim.gif)
 
 ## Setup
