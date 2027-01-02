@@ -50,10 +50,6 @@ the 2 GB swap. A robot's Nav2 stopped responding during the run.
   0.1 m, AMCL limited to 300-800 particles, and route, docking, waypoint
   follower and smoother servers removed.
 - **Lighter Gazebo world:** shadows off, non-directional lights removed.
-- **Less on screen:** no RViz, MoveIt and Nav2 in the background,
-  browsers closed.
-- **Tried ogre1** instead of ogre2, then reverted: colours looked wrong,
-  and a robot hit a shelf while the lidar was rendered with ogre1.
 
 ## Result
 A full run (3 deliveries, overlapped, 728 s) used about **2.85 GB**, down
